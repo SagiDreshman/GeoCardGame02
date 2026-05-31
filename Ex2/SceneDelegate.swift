@@ -1,6 +1,6 @@
 //
 //  SceneDelegate.swift
-//  Ex2
+//  Ex1
 //
 //  Created by Nir Epelbaum on 31/05/2026.
 //
